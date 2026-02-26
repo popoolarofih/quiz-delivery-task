@@ -1,0 +1,14 @@
+{
+  "name": "quiz-delivery-client",
+  "version": "1.0.0",
+  "description": "Node.js CLI client for the quiz delivery system",
+  "main": "client.js",
+  "scripts": {
+    "start": "node client.js",
+    "alice": "node client.js alice",
+    "bob": "node client.js bob"
+  },
+  "dependencies": {
+    "socket.io-client": "^4.7.2"
+  }
+}
